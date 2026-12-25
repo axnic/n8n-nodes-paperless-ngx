@@ -19,29 +19,29 @@ export const description: INodeProperties[] = [
 		noDataExpression: true,
 		options: [
 			{
-				name: 'Create a Correspondent',
+				name: 'Create',
 				value: 'create',
 				action: 'Create a new correspondent',
 				description: 'Create a new correspondent',
 			},
 			{
-				name: 'Delete a Correspondent',
+				name: 'Delete',
 				value: 'remove',
 				action: 'Delete a correspondent',
 			},
 			{
-				name: 'Get a Correspondent',
+				name: 'Get',
 				value: 'get',
 				action: 'Get a correspondent',
 			},
 			{
-				name: 'List Correspondents',
+				name: 'List',
 				value: 'list',
 				action: 'List all correspondents',
 				description: 'List all correspondents',
 			},
 			{
-				name: 'Update a Correspondent',
+				name: 'Update',
 				value: 'update',
 				action: 'Update a correspondent',
 			},

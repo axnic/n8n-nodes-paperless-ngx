@@ -19,29 +19,29 @@ export const description: INodeProperties[] = [
 		noDataExpression: true,
 		options: [
 			{
-				name: 'Create a Tag',
+				name: 'Create',
 				value: 'create',
 				action: 'Create a new tag',
 				description: 'Create a new tag',
 			},
 			{
-				name: 'Delete a Tag',
+				name: 'Delete',
 				value: 'remove',
 				action: 'Delete a tag',
 			},
 			{
-				name: 'Get a Tag',
+				name: 'Get',
 				value: 'get',
 				action: 'Get a tag',
 			},
 			{
-				name: 'List Tags',
+				name: 'List',
 				value: 'list',
 				action: 'List all tags',
 				description: 'List all tags',
 			},
 			{
-				name: 'Update a Tag',
+				name: 'Update',
 				value: 'update',
 				action: 'Update a tag',
 			},

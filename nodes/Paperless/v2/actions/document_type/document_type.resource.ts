@@ -19,29 +19,29 @@ export const description: INodeProperties[] = [
 		noDataExpression: true,
 		options: [
 			{
-				name: 'Create a Document Type',
+				name: 'Create',
 				value: 'create',
 				action: 'Create a new document type',
 				description: 'Create a new document type',
 			},
 			{
-				name: 'Delete a Document Type',
+				name: 'Delete',
 				value: 'remove',
 				action: 'Delete a document type',
 			},
 			{
-				name: 'Get a Document Type',
+				name: 'Get',
 				value: 'get',
 				action: 'Get a document type',
 			},
 			{
-				name: 'List Document Types',
+				name: 'List',
 				value: 'list',
 				action: 'List all document types',
 				description: 'List all document types',
 			},
 			{
-				name: 'Update a Document Type',
+				name: 'Update',
 				value: 'update',
 				action: 'Update a document type',
 			},
