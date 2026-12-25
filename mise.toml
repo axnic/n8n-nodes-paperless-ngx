@@ -40,7 +40,7 @@ experimental = true
 
 [tools]
 node = "lts"                     # Runtime for the node, its build and commitlint
-pnpm = "9"                       # Package manager (package.json: packageManager)
+pnpm = "12"                      # Package manager (package.json: packageManager)
 "github:axnic/rtunk" = "latest"  # Code quality platform (Trunk-compatible), configured in .rtunk/rtunk.yaml
 
 # =============================================================================

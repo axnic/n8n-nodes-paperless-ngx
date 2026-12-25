@@ -1,0 +1,13 @@
+overrides:
+  handlebars: ^4.7.10
+  qs: ^6.17.2
+  stream-json: ^3.9.1
+  # css-select 6 (via @n8n/node-cli) allows only vulnerable domutils 3.
+  "css-select>domutils": ^4.1.2
+
+# No dependency build script is needed to build or lint (isolated-vm does not compile on Node 26).
+allowBuilds:
+  isolated-vm: false
+  cpu-features: false
+  eslint-plugin-n8n-nodes-base: false
+  ssh2: false
