@@ -10,8 +10,6 @@ import { router } from './actions/router';
 import * as version from './actions/version';
 import { listSearch } from './methods';
 
-// The icon comes from the description built in the constructor (versioned node).
-// eslint-disable-next-line @n8n/community-nodes/icon-validation
 export class PaperlessV2 implements INodeType {
 	description: INodeTypeDescription;
 

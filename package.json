@@ -21,7 +21,7 @@
 		"node": ">=22.16",
 		"pnpm": ">=9.1"
 	},
-	"packageManager": "pnpm@9.15.4",
+	"packageManager": "pnpm@12.30.1",
 	"scripts": {
 		"build": "n8n-node build",
 		"build:watch": "tsc --watch",
@@ -45,24 +45,17 @@
 		"strict": true
 	},
 	"devDependencies": {
-		"@n8n/node-cli": "^0.52.5",
-		"@types/node": "^22.20.5",
-		"eslint": "^9.39.5",
-		"n8n-workflow": "^2.16.0",
-		"prettier": "^3.9.10",
-		"typescript": "^5.9.3"
+		"@n8n/node-cli": "^1.7.4",
+		"@types/node": "^22.20.8",
+		"eslint": "^10.17.0",
+		"n8n-workflow": "^3.7.3",
+		"prettier": "^3.10.3",
+		"typescript": "^6.0.3"
 	},
 	"peerDependencies": {
 		"n8n-workflow": "*"
 	},
 	"bugs": {
 		"url": "https://github.com/axnic/n8n-nodes-paperless-ngx/issues"
-	},
-	"pnpm": {
-		"overrides": {
-			"handlebars": "^4.7.10",
-			"qs": "^6.16.0",
-			"stream-json": "^3.6.0"
-		}
 	}
 }

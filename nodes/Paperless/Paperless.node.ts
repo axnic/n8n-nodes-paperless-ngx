@@ -1,5 +1,5 @@
 import { VersionedNodeType, INodeTypeBaseDescription, IVersionedNodeType } from 'n8n-workflow';
-import { PaperlessV2 } from './v2/PaperlessV2.node';
+import { PaperlessV2 } from './v2/PaperlessV2';
 
 export class Paperless extends VersionedNodeType {
 	constructor() {

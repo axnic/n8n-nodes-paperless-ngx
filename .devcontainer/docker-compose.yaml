@@ -15,7 +15,7 @@ services:
       - n8n_persistent:/home/node/.n8n
 
   paperless-redis:
-    image: docker.io/library/redis:7
+    image: docker.io/library/redis:8
     restart: unless-stopped
 
   paperless:

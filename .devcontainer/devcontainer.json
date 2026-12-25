@@ -7,15 +7,15 @@
 	"workspaceFolder": "/workspaces/n8n-nodes-paperless-ngx",
 	// -- IDE configuration
 	"features": {
-		"ghcr.io/devcontainers/features/docker-outside-of-docker:1.6.0": {
+		"ghcr.io/devcontainers/features/docker-outside-of-docker:1.11.0": {
 			"dockerDashComposeVersion": "v2.32.3"
 		},
-		"ghcr.io/devcontainers/features/node:1.6.1": {
+		"ghcr.io/devcontainers/features/node:2.1.2": {
 			"version": "lts",
 			"pnpmVersion": "latest",
 			"installYarnUsingApt": false
 		},
-		"ghcr.io/devcontainers-extra/features/asdf-package:1.0.9": {
+		"ghcr.io/devcontainers-extra/features/asdf-package:1.0.10": {
 			"plugin": "tilt"
 		}
 	},

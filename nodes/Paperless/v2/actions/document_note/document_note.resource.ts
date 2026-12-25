@@ -17,18 +17,18 @@ export const description: INodeProperties[] = [
 		noDataExpression: true,
 		options: [
 			{
-				name: 'Create a Document Note',
+				name: 'Create',
 				value: 'create',
 				action: 'Create a new document note',
 				description: 'Create a new document note',
 			},
 			{
-				name: 'Delete a Document Note',
+				name: 'Delete',
 				value: 'remove',
 				action: 'Delete a document note',
 			},
 			{
-				name: 'List Document Notes',
+				name: 'List',
 				value: 'list',
 				action: 'List all document notes',
 				description: 'List all document notes',

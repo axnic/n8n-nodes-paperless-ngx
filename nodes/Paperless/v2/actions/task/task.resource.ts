@@ -15,7 +15,7 @@ export const description: INodeProperties[] = [
 		noDataExpression: true,
 		options: [
 			{
-				name: 'Get a Task',
+				name: 'Get',
 				value: 'get',
 				action: 'Get a task',
 			},

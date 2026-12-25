@@ -1,6 +1,6 @@
 {
-	"node": "n8n-nodes-base.paperless-ngx",
-	"nodeVersion": "1.0",
+	"node": "@axnic/n8n-nodes-paperless-ngx.paperless",
+	"nodeVersion": "2.0",
 	"codexVersion": "1.0",
 	"categories": ["Data & Storage"],
 	"resources": {

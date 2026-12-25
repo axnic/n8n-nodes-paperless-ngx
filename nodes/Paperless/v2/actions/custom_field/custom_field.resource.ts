@@ -19,29 +19,29 @@ export const description: INodeProperties[] = [
 		noDataExpression: true,
 		options: [
 			{
-				name: 'Create a Custom Field',
+				name: 'Create',
 				value: 'create',
 				action: 'Create a new custom field',
 				description: 'Create a new custom field',
 			},
 			{
-				name: 'Delete a Custom Field',
+				name: 'Delete',
 				value: 'remove',
 				action: 'Delete a custom field',
 			},
 			{
-				name: 'Get a Custom Field',
+				name: 'Get',
 				value: 'get',
 				action: 'Get a custom field',
 			},
 			{
-				name: 'List Custom Fields',
+				name: 'List',
 				value: 'list',
 				action: 'List all custom fields',
 				description: 'List all custom fields',
 			},
 			{
-				name: 'Update a Custom Field',
+				name: 'Update',
 				value: 'update',
 				action: 'Update a custom field',
 			},

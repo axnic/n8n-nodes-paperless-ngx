@@ -35,18 +35,18 @@ export const description: INodeProperties[] = [
 		noDataExpression: true,
 		options: [
 			{
-				name: 'Create a Document',
+				name: 'Create',
 				value: 'create',
 				action: 'Create a new document',
 				description: 'Create a new document',
 			},
 			{
-				name: 'Delete a Document',
+				name: 'Delete',
 				value: 'remove',
 				action: 'Delete a document',
 			},
 			{
-				name: 'Get a Document',
+				name: 'Get',
 				value: 'get',
 				action: 'Get a document',
 			},
@@ -81,13 +81,13 @@ export const description: INodeProperties[] = [
 				description: 'Get the share link of the document',
 			},
 			{
-				name: 'List Documents',
+				name: 'List',
 				value: 'list',
 				action: 'List all documents',
 				description: 'List all documents',
 			},
 			{
-				name: 'Update a Document',
+				name: 'Update',
 				value: 'update',
 				action: 'Update a document',
 			},
