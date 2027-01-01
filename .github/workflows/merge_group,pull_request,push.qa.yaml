@@ -36,7 +36,7 @@ jobs:
   qa:
     name: ✅ Checks
     # Pinned to the axnic/.github commit that last changed this workflow; Terraform keeps it up to date.
-    uses: axnic/.github/.github/workflows/core.qa.yaml@2f6f94e93ed364f083e8e8b8611cde77280d100a # main
+    uses: axnic/.github/.github/workflows/core.qa.yaml@b63db00969c6471f858603ed736beb46c319294b # main
     secrets: inherit
     permissions:
       contents: read
